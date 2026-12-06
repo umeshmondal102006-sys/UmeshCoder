@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Umesh Codes - Personal developer portfolio">
+    <title>UMESH CODES | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">UMESH<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn"
+                aria-label="Toggle theme">☀️</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <p class="small-heading">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hello, I'm <span>Umesh</span></h1>
+                <h2>I'm a <span id="typing">Web Developer</span></h2>
+                <p class="hero-description">
+                    A Computer Science student passionate about coding,
+                    technology and creating beautiful websites.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                    <a href="#contact" class="btn outline-btn">Contact Me</a>
+                </div>
+
+                <div class="social-text">
+                    HTML · CSS · JavaScript · Programming
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container">
+                <p class="small-heading">GET TO KNOW ME</p>
+                <h2 class="section-title">About <span>Me</span></h2>
+
+                <div class="about-card">
+                    <div class="about-icon">👨‍💻</div>
+                    <div>
+                        <h3>Who Am I?</h3>
+                        <p>
+                            I am Umesh, a Computer Science and Engineering
+                            student who loves learning programming and
+                            developing creative digital projects.
+                            My goal is to become a skilled software developer
+                            and build useful applications.
+                        </p>
+                        <a href="#contact" class="btn primary-btn">Let's Connect</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section alternate">
+            <div class="container">
+                <p class="small-heading">WHAT I AM LEARNING</p>
+                <h2 class="section-title">My <span>Skills</span></h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML</h3>
+                        <p>Website structure</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS</h3>
+                        <p>Website styling</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>Website functionality</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🐍</div>
+                        <h3>Python</h3>
+                        <p>Programming</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">☕</div>
+                        <h3>Java</h3>
+                        <p>Object-oriented programming</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">💻</div>
+                        <h3>C</h3>
+                        <p>Programming fundamentals</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <p class="small-heading">MY CREATIONS</p>
+                <h2 class="section-title">My <span>Projects</span></h2>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image">🌱</div>
+                        <div class="project-info">
+                            <h3>AI Crop Doctor</h3>
+                            <p>
+                                An idea for identifying plant diseases
+                                and suggesting possible treatments.
+                            </p>
+                            <span class="tag">AI · Python</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">🎓</div>
+                        <div class="project-info">
+                            <h3>Student Portal</h3>
+                            <p>
+                                A student platform for academic tools,
+                                routines and useful resources.
+                            </p>
+                            <span class="tag">HTML · CSS · JS</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">🌐</div>
+                        <div class="project-info">
+                            <h3>My Portfolio</h3>
+                            <p>
+                                A personal website to showcase my skills,
+                                projects and learning journey.
+                            </p>
+                            <span class="tag">Web Development</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section alternate">
+            <div class="container">
+                <p class="small-heading">GET IN TOUCH</p>
+                <h2 class="section-title">Contact <span>Me</span></h2>
+                <p class="contact-intro">
+                    Have a project idea or want to connect? Send me a message.
+                </p>
+
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5"
+                        placeholder="Write your message..." required></textarea>
+                    <button type="submit" class="btn primary-btn">
+                        Send Message →
+                    </button>
+                    <p id="formStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h2>UMESH<span>.</span></h2>
+            <p>Learning today. Building tomorrow.</p>
+            <p>© <span id="year"></span> Umesh Codes. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top"
+        aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
